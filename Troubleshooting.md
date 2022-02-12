@@ -1,5 +1,5 @@
 # Troubleshooting
 
-*[Sound](SoundTroubleshoot) issues
-*[Screen](ScreenTroubleshoot) issues
-*[Lighting](LightsTroubleshoot) issues
+* [Sound](SoundTroubleshoot) issues
+* [Screen](ScreenTroubleshoot) issues
+* [Lighting](LightsTroubleshoot) issues
