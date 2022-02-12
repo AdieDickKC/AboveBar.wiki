@@ -1,20 +1,6 @@
 # Troubleshooting
-## Sound
-Check the following:
-* Video is playing and has sound?
->There is a visual sound metre on the left side of the screen preview on ProPresenter.
-* Sound getting to the sound desk?
-> There is a visual sound metre above the AV channel. If nothing, you'll need to trace cables (probably time to call for help)
-* Sound is leaving the sound desk?
-> There is a large visual sound metre to the right of the screen. If nothing:
-** Has the AV channel been turned on?
-** Has the AV channel been faded up enough?
-** Is the red master fader set to -5?
-** Has the master output been turned off?
-* Has the PA circuit tripped in the projection room?
-> This happens every few weeks, it can be reset in the lidded box alongside the main projection room switches.
-Caution! Make sure to turn everything down before resetting - otherwise it may suddenly come on very loud and you’ll need to run back down to the auditorium to set at a sensible level.
 
+Troubleshooting [sound](SoundTroubleshoot) issues
 ## Screens
 Check the following:
 * Has a slide been selected?
